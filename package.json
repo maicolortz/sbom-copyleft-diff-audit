@@ -1,0 +1,35 @@
+{
+  "name": "sbom-copyleft-diff-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and pure-JS engine for CycloneDX and SPDX SBOM diffing, compound SPDX license classification, and copyleft compliance auditing.",
+  "main": "src/index.js",
+  "bin": {
+    "sbom-copyleft-diff-audit": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "sbom",
+    "cyclonedx",
+    "spdx",
+    "copyleft",
+    "license-compliance",
+    "supply-chain",
+    "devsecops",
+    "audit",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/sbom-license-auditor/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/sbom-copyleft-diff-audit.git"
+  },
+  "dependencies": {}
+}
